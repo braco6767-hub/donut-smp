@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fakepaylocal",
+  "version": "${version}",
+  "name": "FakePay Local",
+  "description": "Local-only fake pay chat and balance display. Does not transfer server money.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.fakepay.FakePayLocalClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
